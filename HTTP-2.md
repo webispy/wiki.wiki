@@ -28,3 +28,4 @@ Therefore, stream 0x1 cannot be selected as a new stream identifier by a client 
 
 - https://tools.ietf.org/html/rfc7540
 - https://www.slideshare.net/vincirufus/rethiking-perftuningwithhttp2
+- [HTTP/2 implementation in gRPC](https://github.com/grpc/grpc/tree/master/src/core/ext/transport/chttp2/transport)
